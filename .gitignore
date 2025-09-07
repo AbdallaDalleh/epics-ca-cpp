@@ -36,6 +36,15 @@
 *.exe
 *.out
 *.app
+main
 
 # debug information files
 *.dwo
+
+# IDE files
+*.cflags
+*.cxxflags
+*.files
+*.creator*
+*.config
+*.includes
